@@ -1,0 +1,212 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contacto">
+  <main>
+    <!-- Hero Section -->
+    <header class="relative pt-48 pb-32 px-8 overflow-hidden bg-surface">
+      <div class="max-w-7xl mx-auto relative z-10">
+        <h1 class="text-[5rem] md:text-[8rem] font-black tracking-tighter leading-[0.9] text-on-surface">
+          Inicie su <br />
+          <span class="text-primary-container">Renacimiento Digital.</span>
+        </h1>
+        <p class="mt-12 text-on-surface-variant max-w-xl text-xl leading-relaxed">
+          Conéctese con nuestro equipo de arquitectos para redefinir su presencia digital a través de la estrategia, la precisión y la ingeniería innovadora.
+        </p>
+      </div>
+      <div class="absolute -right-20 -top-20 w-[600px] h-[600px] bg-primary-fixed-dim/10 rounded-full blur-[120px] pointer-events-none"></div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-8 pb-32">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+        <!-- Contact Form Section -->
+        <section class="lg:col-span-7">
+          <div class="bg-surface-container-lowest p-12 rounded-xl shadow-sm">
+            <h2 class="text-3xl font-bold tracking-tight mb-8">Enviar un Informe</h2>
+            <form id="contact-form" class="space-y-12">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="relative group">
+                  <label class="block text-xs uppercase tracking-widest font-bold text-on-surface-variant mb-2">Su Nombre</label>
+                  <input 
+                    name="name"
+                    required
+                    class="w-full bg-surface-container-high border-none border-b-2 border-transparent focus:ring-0 focus:border-primary px-4 py-4 transition-all" 
+                    placeholder="Juan Pérez" 
+                    type="text"
+                  />
+                </div>
+                <div class="relative group">
+                  <label class="block text-xs uppercase tracking-widest font-bold text-on-surface-variant mb-2">Correo Electrónico</label>
+                  <input 
+                    name="email"
+                    required
+                    class="w-full bg-surface-container-high border-none border-b-2 border-transparent focus:ring-0 focus:border-primary px-4 py-4 transition-all" 
+                    placeholder="juan@empresa.com" 
+                    type="email"
+                  />
+                </div>
+              </div>
+              <div class="relative group">
+                <label class="block text-xs uppercase tracking-widest font-bold text-on-surface-variant mb-2">Tipo de Consulta</label>
+                <select 
+                  name="type"
+                  class="w-full bg-surface-container-high border-none border-b-2 border-transparent focus:ring-0 focus:border-primary px-4 py-4 transition-all appearance-none"
+                >
+                  <option>Estrategia de Innovación</option>
+                  <option>Arquitectura Técnica</option>
+                  <option>Diseño de Producto</option>
+                  <option>Consulta General</option>
+                </select>
+              </div>
+              <div class="relative group">
+                <label class="block text-xs uppercase tracking-widest font-bold text-on-surface-variant mb-2">Mensaje</label>
+                <textarea 
+                  name="message"
+                  required
+                  class="w-full bg-surface-container-high border-none border-b-2 border-transparent focus:ring-0 focus:border-primary px-4 py-4 transition-all resize-none" 
+                  placeholder="Cuéntenos sobre sus objetivos..." 
+                  rows="5"
+                ></textarea>
+              </div>
+              <button 
+                type="submit"
+                class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary py-5 rounded-md font-bold tracking-widest uppercase text-sm hover:opacity-90 transition-all disabled:opacity-50"
+              >
+                Iniciar Asociación
+              </button>
+              <div id="form-status" class="hidden mt-4 p-4 rounded-md text-sm font-medium"></div>
+            </form>
+          </div>
+        </section>
+
+        <!-- Sidebar Info Section -->
+        <aside class="lg:col-span-5 space-y-16">
+          <!-- Office Locations -->
+          <div>
+            <h3 class="text-xs uppercase tracking-[0.2em] font-black text-primary mb-8">Centros Físicos</h3>
+            <div class="space-y-12">
+              <div class="group">
+                <div class="flex items-start gap-6">
+                  <div class="bg-surface-container p-4 rounded-lg">
+                    <span class="material-symbols-outlined text-primary">location_on</span>
+                  </div>
+                  <div>
+                    <h4 class="text-xl font-bold mb-2">San Francisco</h4>
+                    <p class="text-on-surface-variant leading-relaxed">
+                      The Foundry, 450 Innovation Way<br />
+                      California, 94105
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="group">
+                <div class="flex items-start gap-6">
+                  <div class="bg-surface-container p-4 rounded-lg">
+                    <span class="material-symbols-outlined text-primary">location_on</span>
+                  </div>
+                  <div>
+                    <h4 class="text-xl font-bold mb-2">Londres</h4>
+                    <p class="text-on-surface-variant leading-relaxed">
+                      Architectural Court, 12 Shoreditch High St<br />
+                      E1 6JJ, Reino Unido
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Strategic Inquiries -->
+          <div class="bg-surface-container-low p-8 rounded-xl">
+            <h3 class="text-xs uppercase tracking-[0.2em] font-black text-on-surface mb-6">Consultas Estratégicas</h3>
+            <div class="space-y-4">
+              <div>
+                <p class="text-xs text-on-surface-variant font-medium mb-1">Correo</p>
+                <a class="text-xl font-bold text-primary hover:underline" href="mailto:hello@puntoes.com">hello@puntoes.com</a>
+              </div>
+              <div class="pt-4">
+                <p class="text-xs text-on-surface-variant font-medium mb-1">Prensa y Medios</p>
+                <a class="text-lg font-bold" href="mailto:media@puntoes.com">media@puntoes.com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div>
+            <h3 class="text-xs uppercase tracking-[0.2em] font-black text-on-surface mb-8">Ecosistema Digital</h3>
+            <div class="flex flex-wrap gap-4">
+              <a class="px-6 py-3 bg-white hover:bg-primary hover:text-white transition-all text-sm font-bold tracking-tight rounded-full border border-outline-variant/20 shadow-sm" href="#">LinkedIn</a>
+              <a class="px-6 py-3 bg-white hover:bg-primary hover:text-white transition-all text-sm font-bold tracking-tight rounded-full border border-outline-variant/20 shadow-sm" href="#">Twitter/X</a>
+              <a class="px-6 py-3 bg-white hover:bg-primary hover:text-white transition-all text-sm font-bold tracking-tight rounded-full border border-outline-variant/20 shadow-sm" href="#">Instagram</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Map/Visual Section -->
+    <section class="w-full h-[500px] relative overflow-hidden bg-surface-container">
+      <img 
+        class="w-full h-full object-cover grayscale opacity-30 mix-blend-multiply" 
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7CPqHBYa-jNYfyzuIYYvoh-ox5E1ZUj7m7E7hSQX5ZndsHWTSyYGs-nmLN0quVYemMqooZ8FEcmaofRri5lGTKys3Z9hI2ZcB5IhxFQ5OgjlPnm90shp9Fo148yIMf1KMJBvVFqZJFfHyWJB3TC0cUTuEwbcb9dnADRMiYezTfYloICEjpPCKoRomLLfseeasyYSCyOQkUr-DzxNnzvshiuFaea0P4Ciem3NIzugLtxfU9gBJ8GdotPgCscvpzgrLACL_HQpTNwc" 
+        alt="Global map"
+        referrerpolicy="no-referrer"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+      <div class="absolute inset-0 flex items-center justify-center">
+        <div class="bg-white/80 backdrop-blur-md p-8 rounded-xl shadow-2xl max-w-sm text-center">
+          <span class="material-symbols-outlined text-4xl text-primary mb-4">hub</span>
+          <h4 class="text-lg font-bold mb-2">Conectividad Global</h4>
+          <p class="text-sm text-on-surface-variant">Operando en la intersección de la tecnología y la arquitectura en tres continentes.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>
+
+<script>
+  const form = document.getElementById('contact-form') as HTMLFormElement;
+  const status = document.getElementById('form-status');
+  const submitBtn = form?.querySelector('button[type="submit"]') as HTMLButtonElement;
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!status || !submitBtn) return;
+
+    submitBtn.disabled = true;
+    status.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'bg-green-100', 'text-green-700');
+    status.classList.add('block', 'bg-blue-100', 'text-blue-700');
+    status.textContent = 'Enviando mensaje...';
+
+    const formData = new FormData(form);
+    const data = Object.fromEntries(formData.entries());
+
+    try {
+      // Para sitios estáticos, usamos un servicio como Formspree.
+      // Reemplaza 'TU_ID_DE_FORMSPREE' con tu ID real de https://formspree.io/
+      const FORMSPREE_URL = 'https://formspree.io/f/TU_ID_DE_FORMSPREE';
+      
+      const response = await fetch(FORMSPREE_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data),
+      });
+
+      if (response.ok) {
+        status.classList.replace('bg-blue-100', 'bg-green-100');
+        status.classList.replace('text-blue-700', 'text-green-700');
+        status.textContent = '¡Mensaje enviado con éxito! Nos pondremos en contacto pronto.';
+        form.reset();
+      } else {
+        throw new Error('Error en el servidor');
+      }
+    } catch (error) {
+      status.classList.replace('bg-blue-100', 'bg-red-100');
+      status.classList.replace('text-blue-700', 'text-red-700');
+      status.textContent = 'Hubo un error al enviar el mensaje. Por favor, inténtelo de nuevo.';
+    } finally {
+      submitBtn.disabled = false;
+    }
+  });
+</script>

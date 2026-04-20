@@ -1,0 +1,143 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Home">
+  <main>
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-24 overflow-hidden bg-surface">
+      <div class="container mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 z-10">
+          <span class="uppercase tracking-[0.2em] text-primary font-bold mb-6 block text-xs">El Arquitecto Digital</span>
+          <h1 class="text-[clamp(3.5rem,8vw,5.5rem)] leading-[0.95] font-black tracking-tighter text-on-surface mb-8">
+            Decodificando el Futuro de <br />
+            <span class="text-gradient">la Evolución Digital.</span>
+          </h1>
+          <p class="text-xl text-on-surface-variant max-w-xl leading-relaxed mb-10">
+            No solo construimos sistemas; arquitectamos legados. Puntoes ofrece estrategias de innovación de alto impacto para la élite global.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="/services" class="bg-primary text-on-primary px-8 py-4 rounded-md font-bold tracking-tight hover:bg-primary-container transition-all">
+              Iniciar el Plan Maestro
+            </a>
+            <a href="/about" class="text-primary px-8 py-4 rounded-md font-bold tracking-tight hover:bg-surface-container-high transition-all flex items-center gap-2">
+              Nuestra Metodología <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-4 relative hidden lg:block">
+          <div class="aspect-[3/4] rounded-xl overflow-hidden bg-surface-container-low shadow-2xl">
+            <img 
+              class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" 
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAssj2m8XlWo5F8eSff7_N5mNtLvnrp_gnbkya4wzQLIwSLKWvT2h1AJ5oZX_rAlFadQQUiIR_iTKX9O_DE56dxGYUWwBHQd5fWA7XSE1IbDRdzpMf_PP1SEqYYyfUFIFidP4MJF6-5TxDC9YIbNnBQiwOZwMxIUtYQje9RPXJA-OhfxweB71LStbLYlFoOsw9DSifEjFvOiBK0odR5uujK2i-Be1VQSI6PdT69Kfc8Uku1FvQcTwS07esE7XzzZ2rIgvhQtOan6Uc" 
+              alt="Modern architectural shot"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+          <div class="absolute -bottom-10 -left-10 w-48 h-48 bg-primary-container/20 backdrop-blur-3xl rounded-full -z-10"></div>
+        </div>
+      </div>
+      <div class="absolute bottom-0 right-0 opacity-[0.03] select-none pointer-events-none">
+        <span class="text-[20rem] font-black leading-none transform translate-y-1/2">PUNTOES</span>
+      </div>
+    </section>
+
+    <!-- Expertise Block -->
+    <section class="bg-surface-container-low py-32 px-8">
+      <div class="max-w-5xl mx-auto text-center">
+        <div class="mb-16">
+          <span class="material-symbols-outlined text-primary text-5xl mb-6">architecture</span>
+        </div>
+        <h2 class="text-4xl md:text-6xl font-light tracking-tight text-on-surface leading-tight">
+          La complejidad es el enemigo de la ejecución. <span class="font-bold">Destilamos el ruido</span> en claridad arquitectónica que impulsa un crecimiento exponencial.
+        </h2>
+        <div class="mt-16 flex flex-wrap justify-center gap-12 md:gap-24 grayscale opacity-40">
+          <span class="font-black text-2xl">ESTRATEGIA</span>
+          <span class="font-black text-2xl">DISEÑO</span>
+          <span class="font-black text-2xl">EVOLUCIÓN</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section class="py-32 px-8 bg-surface">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col lg:flex-row justify-between items-end mb-24 gap-8">
+          <div class="max-w-2xl">
+            <span class="uppercase tracking-widest text-secondary font-bold mb-4 block text-xs">Nuestro Enfoque</span>
+            <h3 class="text-4xl md:text-5xl font-bold tracking-tight">El Marco Arquitectónico</h3>
+          </div>
+          <p class="text-on-surface-variant max-w-sm">
+            Las consultoras convencionales entregan informes. Nosotros entregamos cambios estructurales que redefinen su postura digital.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <div class="md:col-span-8 bg-surface-container-lowest p-10 rounded-xl group transition-all hover:bg-white hover:shadow-xl">
+            <div class="flex flex-col h-full justify-between">
+              <div>
+                <span class="material-symbols-outlined text-primary-container text-4xl mb-6">search_insights</span>
+                <h4 class="text-2xl font-bold mb-4">Descubrimiento de Precisión</h4>
+                <p class="text-on-surface-variant max-w-md">
+                  Utilizamos herramientas de diagnóstico propias para mapear su infraestructura digital actual frente a los estándares globales de innovación.
+                </p>
+              </div>
+              <div class="mt-12 flex items-center gap-4 border-t border-surface-container pt-6">
+                <span class="text-xs font-bold uppercase tracking-tighter">Fase 01</span>
+                <div class="h-1 flex-1 bg-surface-container overflow-hidden">
+                  <div class="h-full bg-primary w-1/3"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="md:col-span-4 bg-primary p-1 rounded-xl overflow-hidden">
+            <img 
+              class="w-full h-full object-cover rounded-lg opacity-80 mix-blend-luminosity" 
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEih0x53zzZ4BAnnhovjS_BAKyykiKs0QqNihKfuRSHg10kRtLx6gdPwLtwaqIMdJLl1xY3qqzECMKbqfi0dJb03sUH49ctocd0-Yn8WsfYCH-3C3yTj6rE7BUv_II2NkYWO5BEMli-JfoBvmOxgeMP09ZWtUD49yrwUSz7mViyy9B0bN22ECaweZuq_Swts2wh2ON6jGvPH4hXFituWMr4kCf74rQqdLaMmIsZPede9Wuk7IXhWHlPcQ95br7NzuQLhHDSux_4hQ" 
+              alt="Data visualization"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+          <div class="md:col-span-4 bg-surface-container-high p-10 rounded-xl">
+            <span class="material-symbols-outlined text-on-surface text-4xl mb-6">schema</span>
+            <h4 class="text-2xl font-bold mb-4">Plan Maestro Estratégico</h4>
+            <p class="text-on-surface-variant">
+              Una hoja de ruta que equilibra las victorias inmediatas con el dominio tecnológico a largo plazo.
+            </p>
+          </div>
+          <div class="md:col-span-8 bg-surface-container-low p-10 rounded-xl relative overflow-hidden">
+            <div class="relative z-10">
+              <h4 class="text-2xl font-bold mb-4">Ejecución Autónoma</h4>
+              <p class="text-on-surface-variant max-w-lg mb-8">
+                Desplegamos equipos de arquitectura integrados que colaboran sin fisuras con su liderazgo para impulsar el cambio desde dentro.
+              </p>
+              <ul class="space-y-3">
+                <li class="flex items-center gap-3 text-sm font-medium"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Microservicios Escalables</li>
+                <li class="flex items-center gap-3 text-sm font-medium"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Operaciones Aumentadas por IA</li>
+                <li class="flex items-center gap-3 text-sm font-medium"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Transformación Cloud-Native</li>
+              </ul>
+            </div>
+            <span class="absolute -right-10 -bottom-10 material-symbols-outlined text-on-surface/[0.03] text-[15rem]">rocket_launch</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-32 bg-on-background text-surface relative overflow-hidden">
+      <div class="container mx-auto px-8 text-center relative z-10">
+        <h2 class="text-5xl md:text-7xl font-black tracking-tighter mb-8">¿Listo para Arquitectar <br />la Próxima Década?</h2>
+        <p class="text-outline-variant text-lg max-w-2xl mx-auto mb-12 opacity-80">
+          Únase a las empresas visionarias que han redefinido su industria a través de la consultoría de precisión de Puntoes.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-6">
+          <a href="/contact" class="bg-primary-container text-on-primary-container px-10 py-5 rounded-md font-black uppercase tracking-widest text-sm hover:bg-white hover:text-black transition-all">
+            Programar una Consulta
+          </a>
+        </div>
+      </div>
+      <div class="absolute inset-0 opacity-10 pointer-events-none">
+        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary via-transparent to-transparent"></div>
+      </div>
+    </section>
+  </main>
+</Layout>

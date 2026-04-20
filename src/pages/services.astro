@@ -1,0 +1,94 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Servicios">
+  <main class="pt-24">
+    <!-- Hero Section -->
+    <section class="relative min-h-[716px] flex items-center px-8 lg:px-24 bg-surface overflow-hidden">
+      <div class="max-w-4xl z-10">
+        <label class="block text-primary font-bold tracking-[0.2em] uppercase text-xs mb-6">RESUMEN DE EXPERIENCIA</label>
+        <h1 class="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter text-on-surface mb-8 leading-[1.1]">Transformando la Complejidad en <span class="text-primary-container">Claridad.</span></h1>
+        <p class="text-on-surface-variant text-lg md:text-xl max-w-2xl leading-relaxed">Arquitectamos futuros digitales mediante una estrategia rigurosa y precisión técnica. Navegue por el panorama cambiante de la tecnología empresarial con Puntoes.</p>
+      </div>
+      <div class="absolute right-0 top-0 w-1/2 h-full bg-surface-container-low -skew-x-12 origin-top-right hidden lg:block"></div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="px-8 lg:px-24 py-24 bg-surface">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+        <!-- Strategy Card -->
+        <div class="md:col-span-7 bg-surface-container-lowest p-10 rounded-xl group hover:bg-primary transition-colors duration-500">
+          <span class="material-symbols-outlined text-4xl text-primary-container mb-6 group-hover:text-white">architecture</span>
+          <h3 class="text-3xl font-bold tracking-tight mb-4 group-hover:text-white">Estrategia</h3>
+          <p class="text-on-surface-variant text-lg leading-relaxed group-hover:text-primary-fixed">Desarrollo de hojas de ruta de alto nivel que alinean la inversión tecnológica con los objetivos comerciales principales. No solo planeamos; arquitectamos para la escala y la resiliencia.</p>
+          <div class="mt-8 flex gap-4">
+            <span class="px-4 py-1 bg-secondary-container rounded-full text-xs font-semibold uppercase tracking-wider">Transformación Digital</span>
+            <span class="px-4 py-1 bg-secondary-container rounded-full text-xs font-semibold uppercase tracking-wider">Auditoría Tech M&A</span>
+          </div>
+        </div>
+        
+        <!-- Cloud Card -->
+        <div class="md:col-span-5 bg-surface-container-low p-10 rounded-xl flex flex-col justify-between">
+          <div>
+            <span class="material-symbols-outlined text-4xl text-primary-container mb-6">cloud_done</span>
+            <h3 class="text-2xl font-bold tracking-tight mb-4">Cloud</h3>
+            <p class="text-on-surface-variant leading-relaxed">Migración y optimización fluidas de la infraestructura a ecosistemas nativos de la nube, garantizando agilidad y eficiencia de costos en todos los niveles.</p>
+          </div>
+          <button class="mt-8 text-primary font-bold text-sm flex items-center gap-2 group">Explorar Soluciones Cloud <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span></button>
+        </div>
+
+        <!-- Data Card -->
+        <div class="md:col-span-5 bg-surface-container-low p-10 rounded-xl flex flex-col justify-between">
+          <div>
+            <span class="material-symbols-outlined text-4xl text-primary-container mb-6">database</span>
+            <h3 class="text-2xl font-bold tracking-tight mb-4">Datos</h3>
+            <p class="text-on-surface-variant leading-relaxed">Convirtiendo datos brutos en inteligencia accionable. Construimos los procesos y motores analíticos que impulsan la toma de decisiones basada en datos.</p>
+          </div>
+          <button class="mt-8 text-primary font-bold text-sm flex items-center gap-2 group">Desbloquear el Potencial de los Datos <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span></button>
+        </div>
+
+        <!-- Experience Card -->
+        <div class="md:col-span-7 bg-surface-container-lowest p-10 rounded-xl group hover:bg-tertiary transition-colors duration-500">
+          <span class="material-symbols-outlined text-4xl text-primary-container mb-6 group-hover:text-white">layers</span>
+          <h3 class="text-3xl font-bold tracking-tight mb-4 group-hover:text-white">Experiencia</h3>
+          <p class="text-on-surface-variant text-lg leading-relaxed group-hover:text-tertiary-fixed">Diseño centrado en el usuario que fusiona la utilidad con la elegancia. Creamos interfaces digitales que son intuitivas, accesibles y de alto rendimiento.</p>
+          <div class="mt-8 flex gap-4">
+            <span class="px-4 py-1 bg-surface-container-high rounded-full text-xs font-semibold uppercase tracking-wider">Arquitectura UX</span>
+            <span class="px-4 py-1 bg-surface-container-high rounded-full text-xs font-semibold uppercase tracking-wider">Diseño de Producto</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise Block -->
+    <section class="bg-surface-container-low py-32 px-8 flex flex-col items-center justify-center text-center">
+      <div class="max-w-4xl">
+        <span class="material-symbols-outlined text-5xl text-outline-variant opacity-50 mb-8">format_quote</span>
+        <h2 class="text-4xl md:text-5xl font-light tracking-tight text-on-surface leading-tight">"El arquitecto no construye con bloques, sino con <span class="font-bold">lógica y luz</span>. Aplicamos el mismo principio a su infraestructura digital."</h2>
+        <div class="mt-12 h-1 w-24 bg-primary-container mx-auto"></div>
+      </div>
+    </section>
+
+    <!-- Visual Anchor Section -->
+    <section class="grid grid-cols-1 md:grid-cols-2 bg-surface">
+      <div class="p-12 md:p-24 flex flex-col justify-center">
+        <h2 class="text-4xl font-black tracking-tighter mb-8">¿Listo para evolucionar?</h2>
+        <p class="text-on-surface-variant text-lg mb-12 leading-relaxed">Nuestro equipo de consultores está listo para auditar su stack actual y proponer una hoja de ruta que priorice la eficiencia inmediata y la innovación a largo plazo.</p>
+        <div class="flex flex-wrap gap-6">
+          <a href="/contact" class="bg-primary text-white px-8 py-4 rounded-md font-bold tracking-tight hover:shadow-lg transition-all text-center">Agenda una consulta</a>
+          <a href="#" class="border-2 border-primary-container text-primary px-8 py-4 rounded-md font-bold tracking-tight hover:bg-primary-container hover:text-white transition-all text-center">Descargar Tesis</a>
+        </div>
+      </div>
+      <div class="relative min-h-[500px]">
+        <img 
+          class="absolute inset-0 w-full h-full object-cover" 
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV1G_inanfIHETOqh_tL5RIj-7eI3OnhQfiFMU3r00GesP_m2oQof-fDmNBHBVREo-n8SUQ6-WryH2E8-2xa1DT5i6K-84Kqanx2azVvytk60pseWZnkEkpekXJiIo83IZ-wJKD7Ul_-vFD2X9l7UfdGB_ZPu8mIMofv_OaDN4frn_gMqN5gUi-hqbvYlDshdhXAXkiDdQIdYANXNhUb1K4JnylkMGFnOnzLuI_0S1D5eUDdjzgUyH9OTMbCOeBhGCAC6Fp99os_A" 
+          alt="Modern architectural interior"
+          referrerpolicy="no-referrer"
+        />
+        <div class="absolute inset-0 bg-primary/10 backdrop-grayscale-[0.5]"></div>
+      </div>
+    </section>
+  </main>
+</Layout>
