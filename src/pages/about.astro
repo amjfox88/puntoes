@@ -1,27 +1,38 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout title="Quiénes Somos">
   <main class="pt-24">
     <!-- Hero Section -->
-    <header class="relative px-8 py-32 md:py-48 flex flex-col items-center justify-center text-center overflow-hidden">
+    <header
+      class="relative px-8 py-32 md:py-48 flex flex-col items-center justify-center text-center overflow-hidden"
+    >
       <div class="absolute inset-0 z-0">
-        <img 
-          class="w-full h-full object-cover opacity-10" 
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuASlcnmoctjfKT1L55lWwEdDFYQUxyex6uzGTFBXlw68lvC_VjdX_OZyQNEW3MfpfgSJIuuYqpPRnW42xp4kTFWmK9kLaphNy9C-p8VZd4F-K5oObhlveOXu9M8RYAFly9p8TXZk_JkbVhpJfXqebmP4sGbi3Ta_itWaphVjOZh84XqiWZHWc03q5PH80Zfq-gU6qIpBZSOFEgGOwsR6v8ltPPtB6wlukL0FS6SwEu2s2C3k0pyUkkTJLFLFlG6vuPP265q0ZwjFH8" 
+        <img
+          class="w-full h-full object-cover opacity-10"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuASlcnmoctjfKT1L55lWwEdDFYQUxyex6uzGTFBXlw68lvC_VjdX_OZyQNEW3MfpfgSJIuuYqpPRnW42xp4kTFWmK9kLaphNy9C-p8VZd4F-K5oObhlveOXu9M8RYAFly9p8TXZk_JkbVhpJfXqebmP4sGbi3Ta_itWaphVjOZh84XqiWZHWc03q5PH80Zfq-gU6qIpBZSOFEgGOwsR6v8ltPPtB6wlukL0FS6SwEu2s2C3k0pyUkkTJLFLFlG6vuPP265q0ZwjFH8"
           alt="Architectural background"
           referrerpolicy="no-referrer"
         />
       </div>
-      <div class="relative z-10 max-w-5xl mx-auto">
-        <span class="uppercase tracking-[0.2em] text-primary mb-8 block font-semibold text-xs">Puntoes Philosophy</span>
-        <h1 class="text-6xl md:text-8xl font-black tracking-tighter text-on-surface mb-8 leading-[0.9]">
+      <div class="relative z-10 max-w-5xl mx-auto scroll-animate">
+        <span
+          class="uppercase tracking-[0.2em] text-primary mb-8 block font-semibold text-xs"
+          >Puntoes Philosophy</span
+        >
+        <h1
+          class="text-6xl md:text-8xl font-black tracking-tighter text-on-surface mb-8 leading-[0.9]"
+        >
           Arquitectos del Progreso, <br />
           <span class="text-gradient">Pioneros de la Innovación.</span>
         </h1>
-        <p class="text-on-surface-variant text-xl md:text-2xl max-w-2xl mx-auto leading-relaxed">
-          Redefiniendo el panorama digital a través de la claridad estructural y la previsión estratégica. No solo construimos soluciones; diseñamos legados.
+        <p
+          class="text-on-surface-variant text-xl md:text-2xl max-w-2xl mx-auto leading-relaxed"
+        >
+          Redefiniendo el panorama digital a través de la claridad estructural y
+          la previsión estratégica. No solo construimos soluciones; diseñamos
+          legados.
         </p>
       </div>
     </header>
@@ -30,19 +41,28 @@ import Layout from '../layouts/Layout.astro';
     <section class="px-8 py-24 bg-surface-container-low">
       <div class="max-w-7xl mx-auto">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
-          <div class="md:col-span-7 flex flex-col justify-center pr-0 md:pr-16">
-            <h2 class="text-4xl font-bold tracking-tight mb-8">La Filosofía de la Intencionalidad</h2>
+          <div class="md:col-span-7 flex flex-col justify-center pr-0 md:pr-16 scroll-animate">
+            <h2 class="text-4xl font-bold tracking-tight mb-8">
+              La Filosofía de la Intencionalidad
+            </h2>
             <p class="text-on-surface-variant text-lg leading-relaxed mb-6">
-              En Puntoes, vemos la tecnología como el medio, pero la experiencia humana como la obra maestra. Nuestro enfoque se basa en la creencia de que la transformación digital no es un destino, sino una evolución continua de propósito.
+              En Puntoes, vemos la tecnología como el medio, pero la experiencia
+              humana como la obra maestra. Nuestro enfoque se basa en la
+              creencia de que la transformación digital no es un destino, sino
+              una evolución continua de propósito.
             </p>
             <p class="text-on-surface-variant text-lg leading-relaxed">
-              Cada línea de código, cada pivote estratégico y cada interfaz que diseñamos se mide con una única métrica: <span class="text-primary font-bold italic">impacto</span>. Eliminamos el ruido para centrarnos en la señal, creando marcos potentes y ágiles para empresas globales.
+              Cada línea de código, cada pivote estratégico y cada interfaz que
+              diseñamos se mide con una única métrica: <span
+                class="text-primary font-bold italic">impacto</span
+              >. Eliminamos el ruido para centrarnos en la señal, creando marcos
+              potentes y ágiles para empresas globales.
             </p>
           </div>
-          <div class="md:col-span-5 rounded-xl overflow-hidden shadow-2xl">
-            <img 
-              class="w-full h-[500px] object-cover" 
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpgQBOvnpOfJaLW__t3OVfYVeQZSeuMLVr0CM2s4xbeaV1FY177d4aGliiGG1z34TOHaZsRMD7M9_0AyHeOWgrucTp-7D0U24AQiQau88pP0EZ0PnHQmdTqsReT80TshUnjXCeDqGcf7-FQ6wGb-GrH82CyRPxMuHL0UHTqQ2kiszQM8AZ_1wK4m0DQhEtKI4cVh5aKc8-0acRWkHmJK9p-iZ4grWbMQeH-NilFtfJRI7wQyKTbhZyonzXlpM3MqnursWag-qJVR4" 
+          <div class="md:col-span-5 rounded-xl overflow-hidden shadow-2xl scroll-animate">
+            <img
+              class="w-full h-[500px] object-cover"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpgQBOvnpOfJaLW__t3OVfYVeQZSeuMLVr0CM2s4xbeaV1FY177d4aGliiGG1z34TOHaZsRMD7M9_0AyHeOWgrucTp-7D0U24AQiQau88pP0EZ0PnHQmdTqsReT80TshUnjXCeDqGcf7-FQ6wGb-GrH82CyRPxMuHL0UHTqQ2kiszQM8AZ_1wK4m0DQhEtKI4cVh5aKc8-0acRWkHmJK9p-iZ4grWbMQeH-NilFtfJRI7wQyKTbhZyonzXlpM3MqnursWag-qJVR4"
               alt="Team collaboration"
               referrerpolicy="no-referrer"
             />
@@ -52,11 +72,19 @@ import Layout from '../layouts/Layout.astro';
     </section>
 
     <!-- Expertise Block -->
-    <section class="py-32 px-8 flex flex-col items-center justify-center text-center bg-surface">
-      <div class="max-w-4xl mx-auto space-y-12">
-        <span class="material-symbols-outlined text-primary text-6xl" style="font-variation-settings: 'FILL' 1;">architecture</span>
-        <blockquote class="text-4xl md:text-5xl font-medium italic tracking-tight text-on-surface">
-          "La innovación no es la búsqueda de lo nuevo, sino el refinamiento de lo esencial."
+    <section
+      class="py-32 px-8 flex flex-col items-center justify-center text-center bg-surface"
+    >
+      <div class="max-w-4xl mx-auto space-y-12 scroll-animate">
+        <span
+          class="material-symbols-outlined text-primary text-6xl"
+          style="font-variation-settings: 'FILL' 1;">architecture</span
+        >
+        <blockquote
+          class="text-4xl md:text-5xl font-medium italic tracking-tight text-on-surface"
+        >
+          "La innovación no es la búsqueda de lo nuevo, sino el refinamiento de
+          lo esencial."
         </blockquote>
         <div class="h-1 w-24 bg-primary mx-auto"></div>
       </div>
@@ -65,36 +93,59 @@ import Layout from '../layouts/Layout.astro';
     <!-- Core Values -->
     <section class="px-8 py-24 bg-surface-container-low">
       <div class="max-w-7xl mx-auto">
-        <div class="mb-16">
-          <h2 class="text-5xl font-bold tracking-tighter mb-4">Valores Fundamentales</h2>
-          <p class="text-on-surface-variant max-w-xl">Principios fundamentales que impulsan nuestra estrategia de transformación digital.</p>
+        <div class="mb-16 scroll-animate">
+          <h2 class="text-5xl font-bold tracking-tighter mb-4">
+            Valores Fundamentales
+          </h2>
+          <p class="text-on-surface-variant max-w-xl">
+            Principios fundamentales que impulsan nuestra estrategia de
+            transformación digital.
+          </p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="bg-surface-container-lowest p-12 rounded-xl transition-all duration-300 hover:translate-y-[-8px]">
-            <div class="w-12 h-12 bg-primary-fixed flex items-center justify-center rounded-lg mb-8">
+          <div
+            class="bg-surface-container-lowest p-12 rounded-xl transition-colors duration-300 scroll-animate"
+          >
+            <div
+              class="w-12 h-12 bg-primary-fixed flex items-center justify-center rounded-lg mb-8"
+            >
               <span class="material-symbols-outlined text-primary">speed</span>
             </div>
             <h3 class="text-xl font-bold mb-4">Agilidad de Precisión</h3>
             <p class="text-on-surface-variant leading-relaxed text-sm">
-              La velocidad no es nada sin dirección. Nos movemos con un impulso enfocado, asegurando que la entrega rápida nunca comprometa la integridad estructural.
+              La velocidad no es nada sin dirección. Nos movemos con un impulso
+              enfocado, asegurando que la entrega rápida nunca comprometa la
+              integridad estructural.
             </p>
           </div>
-          <div class="bg-surface-container-lowest p-12 rounded-xl transition-all duration-300 hover:translate-y-[-8px]">
-            <div class="w-12 h-12 bg-tertiary-fixed flex items-center justify-center rounded-lg mb-8">
-              <span class="material-symbols-outlined text-tertiary">diamond</span>
+          <div
+            class="bg-surface-container-lowest p-12 rounded-xl transition-colors duration-300 scroll-animate"
+          >
+            <div
+              class="w-12 h-12 bg-tertiary-fixed flex items-center justify-center rounded-lg mb-8"
+            >
+              <span class="material-symbols-outlined text-tertiary"
+                >diamond</span
+              >
             </div>
             <h3 class="text-xl font-bold mb-4">Claridad Radical</h3>
             <p class="text-on-surface-variant leading-relaxed text-sm">
-              La complejidad es el enemigo del progreso. Eliminamos lo innecesario para revelar el camino más eficiente hacia el éxito.
+              La complejidad es el enemigo del progreso. Eliminamos lo
+              innecesario para revelar el camino más eficiente hacia el éxito.
             </p>
           </div>
-          <div class="bg-surface-container-lowest p-12 rounded-xl transition-all duration-300 hover:translate-y-[-8px]">
-            <div class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-lg mb-8">
+          <div
+            class="bg-surface-container-lowest p-12 rounded-xl transition-colors duration-300 scroll-animate"
+          >
+            <div
+              class="w-12 h-12 bg-secondary-fixed flex items-center justify-center rounded-lg mb-8"
+            >
               <span class="material-symbols-outlined text-secondary">eco</span>
             </div>
             <h3 class="text-xl font-bold mb-4">Impacto Sostenible</h3>
             <p class="text-on-surface-variant leading-relaxed text-sm">
-              Diseñamos para el futuro, construyendo sistemas escalables que crecen junto a su organización respetando los recursos digitales.
+              Diseñamos para el futuro, construyendo sistemas escalables que
+              crecen junto a su organización respetando los recursos digitales.
             </p>
           </div>
         </div>
@@ -104,43 +155,106 @@ import Layout from '../layouts/Layout.astro';
     <!-- Evolution Timeline -->
     <section class="px-8 py-32 bg-surface">
       <div class="max-w-4xl mx-auto">
-        <div class="text-center mb-20">
-          <h2 class="text-4xl font-black tracking-tighter uppercase mb-4">La Evolución</h2>
-          <p class="text-on-surface-variant">Una década arquitectando la frontera digital.</p>
+        <div class="text-center mb-20 scroll-animate">
+          <h2 class="text-4xl font-black tracking-tighter uppercase mb-4">
+            La Evolución
+          </h2>
+          <p class="text-on-surface-variant">
+            25 años arquitectando la frontera digital.
+          </p>
         </div>
         <div class="relative space-y-16">
-          <div class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-outline-variant/20"></div>
-          
+          <div
+            class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-outline-variant/20"
+          >
+          </div>
+
           <div class="relative flex items-center justify-between group">
             <div class="w-5/12 text-right pr-12">
-              <h4 class="text-lg font-bold text-primary">2014</h4>
-              <p class="text-sm text-on-surface-variant font-medium uppercase tracking-widest">La Fundación</p>
+              <h4 class="text-lg font-bold text-primary">1999</h4>
+              <p
+                class="text-sm text-on-surface-variant font-medium uppercase tracking-widest"
+              >
+                La Fundación
+              </p>
             </div>
-            <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-surface-tint border-4 border-surface z-10"></div>
+            <div
+              class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-surface-tint border-4 border-surface z-10"
+            >
+            </div>
             <div class="w-5/12 pl-12">
-              <p class="text-sm text-on-surface-variant">Puntoes se lanza en Londres con la misión de cerrar la brecha entre la estrategia empresarial y la ejecución técnica.</p>
+              <p class="text-sm text-on-surface-variant">
+                Puntoes nace en el año 1999 con una clara misión, impulsar el
+                talento a través del aprendizaje continuo, desarrollando
+                soluciones mediante apoyo tecnológico para proporcionar a
+                nuestros clientes, las soluciones demandadas.
+              </p>
+            </div>
+          </div>
+
+          <div class="relative flex items-center justify-between group scroll-animate">
+            <div class="w-5/12 text-right pr-12">
+              <p class="text-sm text-on-surface-variant">
+                Fuimos creciendo, en otras áreas formativas, como la gestión y
+                el desarrollo de las habilidades directivas y sociales (2003)
+                ICAP (Inteligencia y Capacidad).
+              </p>
+            </div>
+            <div
+              class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-surface-tint border-4 border-surface z-10"
+            >
+            </div>
+            <div class="w-5/12 pl-12">
+              <h4 class="text-lg font-bold text-primary">2003</h4>
+              <p
+                class="text-sm text-on-surface-variant font-medium uppercase tracking-widest"
+              >
+                Expansión Formativa
+              </p>
+            </div>
+          </div>
+
+          <div class="relative flex items-center justify-between group scroll-animate">
+            <div class="w-5/12 text-right pr-12">
+              <h4 class="text-lg font-bold text-primary">2010</h4>
+              <p
+                class="text-sm text-on-surface-variant font-medium uppercase tracking-widest"
+              >
+                Diversificación
+              </p>
+            </div>
+            <div
+              class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-surface-tint border-4 border-surface z-10"
+            >
+            </div>
+            <div class="w-5/12 pl-12">
+              <p class="text-sm text-on-surface-variant">
+                Igualmente en el año 2010, nos introducimos en el mundo de la
+                formación en seguridad laboral y en el sector energético y
+                creamos Tecfortres.
+              </p>
             </div>
           </div>
 
           <div class="relative flex items-center justify-between group">
             <div class="w-5/12 text-right pr-12">
-              <p class="text-sm text-on-surface-variant">Expansión a los mercados europeos, siendo pioneros en la metodología 'Architectural Sprints' para clientes de Fortune 500.</p>
+              <p class="text-sm text-on-surface-variant">
+                Por tanto a fecha de hoy, somos un grupo empresarial capaz de
+                afrontar con éxito, proyectos de consultoría y formación en
+                numerosos sectores y disciplinas.
+              </p>
             </div>
-            <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-surface-tint border-4 border-surface z-10"></div>
+            <div
+              class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-surface-tint border-4 border-surface z-10"
+            >
+            </div>
             <div class="w-5/12 pl-12">
-              <h4 class="text-lg font-bold text-primary">2018</h4>
-              <p class="text-sm text-on-surface-variant font-medium uppercase tracking-widest">Expansión Global</p>
-            </div>
-          </div>
-
-          <div class="relative flex items-center justify-between group">
-            <div class="w-5/12 text-right pr-12">
-              <h4 class="text-lg font-bold text-primary">2024</h4>
-              <p class="text-sm text-on-surface-variant font-medium uppercase tracking-widest">El Arquitecto Digital</p>
-            </div>
-            <div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-surface-tint border-4 border-surface z-10"></div>
-            <div class="w-5/12 pl-12">
-              <p class="text-sm text-on-surface-variant">Rebranding para reflejar nuestro enfoque en la innovación sostenible y la integración de ecosistemas de IA empáticos.</p>
+              <h4 class="text-lg font-bold text-primary">Actualidad</h4>
+              <p
+                class="text-sm text-on-surface-variant font-medium uppercase tracking-widest"
+              >
+                Grupo Empresarial
+              </p>
             </div>
           </div>
         </div>
